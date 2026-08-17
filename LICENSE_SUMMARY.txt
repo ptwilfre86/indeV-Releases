@@ -1,0 +1,26 @@
+LICENSE SUMMARY
+
+Product:            indeV
+Publisher:          ENAPPTS LLC
+License Type:       Proprietary / Commercial
+Primary License:    /LICENSE
+EULA:               /EULA.txt
+Third-Party Notice: /THIRD_PARTY_LICENSES.txt
+
+indeV is a separately installed ENAPPTS add-on. Use requires an active ENAPPTS
+license entitlement. Its executable, updater metadata, data, and uninstaller
+remain independent from the ENAPPTS core application.
+
+Release distribution requirements:
+
+  [ ] Present EULA during installation.
+  [ ] Bundle LICENSE, EULA.txt, and THIRD_PARTY_LICENSES.txt.
+  [ ] Maintain the applicable PyQt6 commercial distribution license.
+  [ ] Preserve Qt, Chromium, and other required third-party notices.
+  [ ] Exclude private signing keys, certificates, and credentials.
+  [ ] Sign and timestamp the installer using an authorized certificate.
+  [ ] Publish and verify the installer SHA-256 digest.
+  [ ] Test install, upgrade, repair, launch, and uninstall on clean systems.
+  [ ] Confirm uninstall preserves user-authored projects and settings.
+
+Document Date: 2026-08-16

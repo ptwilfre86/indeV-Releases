@@ -1,0 +1,88 @@
+THIRD-PARTY SOFTWARE LICENSES
+
+indeV — Documentation Authoring Add-on
+Copyright (c) 2026 ENAPPTS LLC. All rights reserved.
+
+indeV is proprietary software. The following third-party components are used
+at runtime or during release production. Exact installed versions are resolved
+from the supported ranges in requirements.txt and the release build environment.
+
+===============================================================================
+RUNTIME
+===============================================================================
+
+Python
+License: Python Software Foundation License
+Use: Application runtime.
+
+PyQt6, PyQt6-Qt6, PyQt6-sip, and PyQt6-WebEngine
+License: Commercial license from Riverbank Computing; applicable Qt and
+Chromium notices remain included with their distributed runtime components.
+Use: Desktop GUI, Qt runtime, and HTML preview engine.
+Distribution prerequisite: ENAPPTS LLC must maintain the applicable commercial
+license and comply with bundled third-party notice obligations.
+
+Jinja2
+License: BSD 3-Clause
+Use: HTML document templating.
+
+MarkupSafe
+License: BSD 3-Clause
+Use: Jinja2 escaping dependency.
+
+Pygments
+License: BSD 2-Clause
+Use: Source-code syntax highlighting.
+
+cryptography
+License: Apache License 2.0 or BSD 3-Clause
+Use: Signed ENAPPTS license verification.
+
+cffi
+License: MIT
+Use: cryptography runtime dependency.
+
+pycparser
+License: BSD 3-Clause
+Use: cffi build/runtime dependency.
+
+SQLite
+License: Public Domain
+Use: Local project persistence through Python's sqlite3 module.
+
+===============================================================================
+BUILD AND TEST ONLY
+===============================================================================
+
+PyInstaller and pyinstaller-hooks-contrib
+License: GPL 2.0 with the PyInstaller bootloader exception; Apache 2.0 for
+pyinstaller-hooks-contrib where applicable.
+Use: Creation of distributable application bundles. PyInstaller's exception
+permits distribution of the resulting proprietary executable.
+
+Pillow
+License: MIT-CMU License
+Use: Build-time conversion of application branding into native bundle icon
+resources; not required by the installed application.
+
+pytest
+License: MIT
+Use: Automated tests; not required by the installed application.
+
+pytest-qt
+License: MIT
+Use: Qt automated tests; not required by the installed application.
+
+Inno Setup
+License: Inno Setup License
+Use: Windows installer compilation; not installed with indeV.
+
+===============================================================================
+NOTICE
+===============================================================================
+
+Each named component is owned by its respective copyright holder. This notice
+does not replace the license texts and notices shipped by those components.
+Release engineering must review the resolved dependency inventory before every
+commercial distribution and retain all notices required by the exact versions
+included in the installer.
